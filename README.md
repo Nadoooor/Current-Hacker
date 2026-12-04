@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/0b83769a-aa2b-43d3-8b78-336cbc847d41?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Current-Hacker
 ## PCB:
 ![Screenshot 2025-05-01 152434](https://github.com/user-attachments/assets/6b411e5c-d1dd-4e1a-91c5-3289ceede1da)
